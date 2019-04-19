@@ -1,3 +1,3 @@
-# ***SaLoMon*** (***BSD*** port)<img src="https://raw.githubusercontent.com/urbanware-org/salomon-bsd/master/wiki/salomon.png" alt="SaLoMon logo" align="right"/>
+# ***SaLoMon*** (***BSD*** port)<img src="https://raw.githubusercontent.com/urbanware-org/salomon-bsd/master/wiki/salomon-bsd.png" alt="SaLoMon-BSD logo" align="right"/>
 
 The *SaLoMon* wiki can be found [here](https://github.com/urbanware-org/salomon/wiki).
